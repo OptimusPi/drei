@@ -1,6 +1,6 @@
 {
   "name": "@pinkaphant/drei",
-  "version": "10.7.10",
+  "version": "10.7.11",
   "private": true,
   "publishConfig": {
     "access": "public"
@@ -131,7 +131,7 @@
     "vite-plugin-glslify": "^2.1.0"
   },
   "peerDependencies": {
-    "@react-three/fiber": "^9.0.0",
+    "@react-three/fiber": "^9.0.0 || ^10.0.0-alpha.0 || ^10.0.0-beta.0",
     "react": "^19",
     "react-dom": "^19",
     "three": ">=0.159"
