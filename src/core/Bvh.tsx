@@ -89,7 +89,7 @@ export const Bvh: ForwardRefComponent<BvhProps, Group> = /* @__PURE__ */ React.f
 
     React.useEffect(() => {
       if (enabled) {
-        const options = { strategy, verbose, setBoundingBox, maxDepth, maxLeafTris, indirect }
+        const options = { strategy, verbose, setBoundingBox, maxDepth, maxLeafTris, targetLeafSize: maxLeafTris, indirect }
         const group = ref.current
         // This can only safely work if the component is used once, but there is no alternative.
         // Hijacking the raycast method to do it for individual meshes is not an option as it would
@@ -114,7 +114,7 @@ export const Bvh: ForwardRefComponent<BvhProps, Group> = /* @__PURE__ */ React.f
           })
         }
       }
-    }, [])
+    }, [enabled])
 
     return (
       <group ref={ref} {...props}>
