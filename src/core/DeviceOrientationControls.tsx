@@ -32,7 +32,7 @@ export const DeviceOrientationControls: ForwardRefComponent<
       return () => controls?.removeEventListener?.('change', callback)
     }, [onChange, controls, invalidate])
 
-    useFrame(() => controls?.update(), -1)
+    useFrame(() => controls?.update())
 
     React.useEffect(() => {
       const current = controls
