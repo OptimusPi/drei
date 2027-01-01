@@ -60,7 +60,7 @@ export const OrbitControls: ForwardRefComponent<OrbitControlsProps, OrbitControl
 
       useFrame(() => {
         if (controls.enabled) controls.update()
-      }, -1)
+      })
 
       React.useEffect(() => {
         if (keyEvents) {

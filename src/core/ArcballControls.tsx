@@ -39,7 +39,7 @@ export const ArcballControls: ForwardRefComponent<ArcballControlsProps, ArcballC
 
       useFrame(() => {
         if (controls.enabled) controls.update()
-      }, -1)
+      })
 
       useEffect(() => {
         controls.connect(explDomElement)

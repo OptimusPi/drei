@@ -29,7 +29,7 @@ export const FirstPersonControls: ForwardRefComponent<FirstPersonControlsProps, 
 
       useFrame((_, delta) => {
         controls.update(delta)
-      }, -1)
+      })
 
       return controls ? <primitive ref={ref} object={controls} {...props} /> : null
     }

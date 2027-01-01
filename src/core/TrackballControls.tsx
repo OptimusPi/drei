@@ -34,7 +34,7 @@ export const TrackballControls: ForwardRefComponent<TrackballControlsProps, Trac
 
       useFrame(() => {
         if (controls.enabled) controls.update()
-      }, -1)
+      })
 
       React.useEffect(() => {
         controls.connect(explDomElement)

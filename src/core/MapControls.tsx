@@ -64,7 +64,7 @@ export const MapControls: ForwardRefComponent<MapControlsProps, MapControlsImpl>
     }
   }, [makeDefault, controls])
 
-  useFrame(() => controls.update(), -1)
+  useFrame(() => controls.update())
 
   return <primitive ref={ref} object={controls} enableDamping {...rest} />
 })

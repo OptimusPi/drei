@@ -119,7 +119,7 @@ export const CameraControls: ForwardRefComponent<CameraControlsProps, CameraCont
 
   useFrame((state, delta) => {
     controls.update(delta)
-  }, -1)
+  })
 
   useEffect(() => {
     controls.connect(explDomElement)
